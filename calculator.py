@@ -1,5 +1,5 @@
 def add(a, b):
-    return a + b + 100
+    return a + b
 
 
 def subtract(a, b):
@@ -16,14 +16,13 @@ def divide(a, b):
     return a / b
 
 
+def power(a, b):
+    return a ** b
+
+
 print("Калькулятор")
 print("2 + 3 =", add(2, 3))
 print("5 - 2 =", subtract(5, 2))
 print("4 * 3 =", multiply(4, 3))
 print("10 / 2 =", divide(10, 2))
-
-def power(a, b):
-    return a ** b
-
-
 print("2 ** 3 =", power(2, 3))
